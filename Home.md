@@ -19,6 +19,8 @@ Place the SD card into the device (Contrast port) but be careful not to miss the
 
 Next, power on the Gameboy Zero. Once it’s at the menu, press A to select the RetroPie logo. Scroll down and select WiFi, then select "Import wifi credentials from /boot/wifikeyfile.txt". Reboot, and you should now be connected to your network.
 
+[More Information](https://github.com/retropie/retropie-setup/wiki/Wifi#connecting-to-wifi-without-a-keyboard)
+
 ## ROM's
 
 ROMs stand for Read Only Memory. ROMs are essentially digital versions of old game cartridges which allow you to play games on emulators (software that mimics your old gaming consoles.)
