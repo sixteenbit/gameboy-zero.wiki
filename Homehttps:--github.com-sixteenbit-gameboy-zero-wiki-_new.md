@@ -93,7 +93,7 @@ You can also log in as root if you wish to change more files than just the roms,
 
 [More Information](https://github.com/retropie/retropie-setup/wiki/Transferring-Roms)
 
-### Overclocking
+## Overclocking
 
 Add the following to the end of `/boot/config.txt`
 
