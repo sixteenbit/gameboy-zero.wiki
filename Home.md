@@ -40,11 +40,11 @@ These handhelds are able to play these systems (but not limited to):
 
 [Supported Systems](https://github.com/retropie/retropie-setup/wiki/Supported-Systems)
 
-## Transferring Roms
+### Transferring Roms
 
 There are three main methods of transferring roms: via USB stick, via SFTP, and via Windows (Samba) shares
 
-### USB stick
+#### USB stick
 
 1. (ensure that your USB is formatted to FAT32)
 2. first create a folder called `retropie` on your USB stick
@@ -56,7 +56,7 @@ There are three main methods of transferring roms: via USB stick, via SFTP, and 
 8. you can now remove the USB stick.
 9. refresh emulationstation by pressing F4, or choosing quit from the start menu
 
-### SFTP
+#### SFTP
 
 [SFTP](https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol) or SSH File Transfer Protocol also called Secure File Transfer Protocol is a network protocol that allows you to securely transfer files over a network. Naturally both your PC and Pi will need to be connected to the same network via Ethernet or Wifi in order to successfully transfer your files.
 
@@ -80,7 +80,7 @@ Simply drop the files in the ~/RetroPie/roms/$CONSOLE folder, where $CONSOLE is 
 
 You can also log in as root if you wish to change more files than just the roms, but you first need to enable the root password by typing `sudo passwd root` into the terminal and choosing a new root password.
 
-### Samba-Shares
+#### Samba-Shares
 
 [Samba](https://www.samba.org/samba/what_is_samba.html) is a software suite that allows you to access file systems over the network. Naturally both your PC and Pi will need to be connected to the same network via Ethernet or Wifi in order to successfully transfer your files. 
 
