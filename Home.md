@@ -1,6 +1,6 @@
 # Thank you.
 
-First of all, thank you for purchasing this [Custom Built Gameboy Zero](https://www.etsy.com/listing/611602491/custom-gameboy-zero?ref=shop_home_feat_1). A lot of time and effort went into creating this device for you, so please enjoy!
+First of all, thank you for purchasing this [Custom Gameboy Zero](https://www.etsy.com/listing/611602491/custom-gameboy-zero?ref=shop_home_feat_1). A lot of time and effort went into creating this device for you, so please enjoy!
 
 ## Operating System
 
