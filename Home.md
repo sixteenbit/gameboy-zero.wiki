@@ -4,7 +4,7 @@ First of all, thank you for purchasing this [Custom Gameboy Zero](https://www.et
 
 ## Operating System
 
-The device comes with RetroPie 4.3 installed with some modifications that allows the controller, audio, and other optimizations to function. If you need to re-install or upgrade your SD card in the future, please go to https://github.com/sixteenbit/gameboy-zero to download the latest pre-configured RetroPie image.
+The device comes with RetroPie 4.3 installed with some modifications that allows the controller, audio, and other optimizations to function. If you need to re-install or upgrade your SD card in the future, please go to https://github.com/sixteenbit/gameboy-zero/wiki/Reinstalling-RetroPie for more information.
 
 ## Setup Wi-Fi
 
