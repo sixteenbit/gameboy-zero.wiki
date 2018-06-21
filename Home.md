@@ -15,6 +15,6 @@ ssid="NETWORK_NAME"
 psk="NETWORK_PASSWORD"
 ```
 
-Place the SD card into the device (Contract port) but be careful not to miss the slot and drop the card into the Gameboy Zero.
+Place the SD card into the device (Contrast port) but be careful not to miss the slot and drop the card into the Gameboy Zero.
 
 Next, power on the Gameboy Zero. Once it’s at the menu, press A to select the RetroPie logo. Scroll down and select WiFi, then select "Import wifi credentials from /boot/wifikeyfile.txt". Reboot, and you should now be connected to your network.
