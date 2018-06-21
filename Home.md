@@ -25,6 +25,21 @@ Next, power on the Gameboy Zero. Once it’s at the menu, press A to select the 
 
 ROMs stand for Read Only Memory. ROMs are essentially digital versions of old game cartridges which allow you to play games on emulators (software that mimics your old gaming consoles.)
 
+### Recommended Emulators
+
+These handhelds are able to play these systems (but not limited to):
+
+- Atari 2600
+- Atari LYNX
+- Nintendo
+- Gameboy
+- Gameboy Color
+- Gameboy Advance
+- Sega Genesis
+- Super Nintendo
+
+[Supported Systems](https://github.com/retropie/retropie-setup/wiki/Supported-Systems)
+
 ## Transferring Roms
 
 There are three main methods of transferring roms: via USB stick, via SFTP, and via Windows (Samba) shares
