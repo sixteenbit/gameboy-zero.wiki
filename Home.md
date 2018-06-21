@@ -10,8 +10,10 @@ The device comes with RetroPie 4.3 installed with some modifications that allows
 
 Before inserting the SD including with your device, you’ll need to setup WiFi, so that you can transfer games. There are a few ways to accomplish this but the easiest is to plug the SD card into your PC/Mac. Create a file called wifikeyfile.txt in the root of the SD card. Add the following to the file and update it with your credentials.
 
+```
 ssid="NETWORK_NAME"
 psk="NETWORK_PASSWORD"
+```
 
 Place the SD card into the device (Contract port) but be careful not to miss the slot and drop the card into the Gameboy Zero.
 
