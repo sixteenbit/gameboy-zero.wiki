@@ -34,13 +34,12 @@ These handhelds are able to play these systems (but not limited to):
 - Nintendo
 - Gameboy
 - Gameboy Color
-- Gameboy Advance*
+- Gameboy Advance (In order for GBA to work, you'll need to Google for the GBA BIOS and place it into the `/home/pi/RetroPie/BIOS` directory. [More Information](https://github.com/RetroPie/RetroPie-Setup/wiki/Game-Boy-Advance#bios))
 - Sega Genesis
 - Super Nintendo
 
 [Supported Systems](https://github.com/retropie/retropie-setup/wiki/Supported-Systems)
 
-* Gameboy Advance - In order for GBA to work, you'll need to Google for the GBA BIOS and place it into the `/home/pi/RetroPie/BIOS` directory. [More Information](https://github.com/RetroPie/RetroPie-Setup/wiki/Game-Boy-Advance#bios)
 
 ### Transferring Roms
 
